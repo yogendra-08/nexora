@@ -1,0 +1,3006 @@
+{
+  "_readme": "Edit this file to curate projects. See README.md > Adding projects. Order = newest-first (matches your GitHub 'recently updated' list).",
+  "projects": [
+    {
+      "slug": "pr-tracker",
+      "repo": "pr-tracker",
+      "name": "pr-tracker",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "Git",
+        "GitHub"
+      ],
+      "summary": "A private repository for tracking daily practice through structured Git branches and GitHub pull requests.",
+      "description": "Tracks daily practice using structured Git branches and GitHub Pull Requests, with a focus on learning Git workflows and contribution management.",
+      "featured": false,
+      "visibility": "private",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Structured Git branches",
+        "GitHub Pull Request workflow",
+        "Focus on contribution management"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/pr-tracker/cover",
+      "artwork": [
+        "/images/projects/pr-tracker/blueprint"
+      ]
+    },
+    {
+      "slug": "leetcode-grind",
+      "repo": "leetcode-grind",
+      "name": "leetcode-grind",
+      "category": "dsa",
+      "appType": "notes",
+      "tags": [
+        "Java",
+        "C++",
+        "DSA"
+      ],
+      "summary": "A personal repository documenting a LeetCode and DSA journey, with solutions organised by problem.",
+      "description": "A personal repository documenting a LeetCode grind and DSA journey. Contains solutions in C++ and Java, organised by problem, to track consistency and improve problem-solving skills.",
+      "featured": false,
+      "visibility": "private",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Solutions in C++ and Java",
+        "Organised by problem",
+        "Tracks consistency"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/leetcode-grind/cover",
+      "artwork": [
+        "/images/projects/leetcode-grind/blueprint"
+      ]
+    },
+    {
+      "slug": "gitpulse-github-companion",
+      "repo": "GitPulse-GitHub_Companion",
+      "name": "GitPulse-GitHub_Companion",
+      "category": "security-tools",
+      "appType": "extension",
+      "tags": [
+        "TypeScript",
+        "Chrome Extension"
+      ],
+      "summary": "A Chrome extension that tracks GitHub activity, pull requests and issues in a unified developer dashboard.",
+      "description": "A feature-rich Chrome Extension that helps developers track GitHub activity, monitor pull requests and issues, explore repositories, and manage their developer workflow through a unified dashboard.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Track GitHub activity",
+        "Monitor pull requests and issues",
+        "Explore repositories",
+        "Unified developer-workflow dashboard"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/gitpulse-github-companion/cover",
+      "artwork": [
+        "/images/projects/gitpulse-github-companion/blueprint"
+      ]
+    },
+    {
+      "slug": "yogendra-08",
+      "repo": "yogendra-08",
+      "name": "yogendra-08",
+      "category": "other",
+      "appType": "notes",
+      "tags": [
+        "Markdown",
+        "GitHub Actions",
+        "Python",
+        "Flask",
+        "Firebase"
+      ],
+      "summary": "The GitHub profile README for yogendra-08.",
+      "description": "The special profile repository whose README is shown on the GitHub profile page. It lists Python, Flask, Firebase and GitHub Actions.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 6,
+        "forks": null
+      },
+      "cover": "/images/projects/yogendra-08/cover",
+      "artwork": [
+        "/images/projects/yogendra-08/blueprint"
+      ]
+    },
+    {
+      "slug": "roadrush-2d",
+      "repo": "roadrush-2d",
+      "name": "roadrush-2d",
+      "category": "games-creative",
+      "appType": "game",
+      "tags": [
+        "Python",
+        "Tkinter"
+      ],
+      "summary": "A 2D car driving and racing game built with Python Tkinter.",
+      "description": "A 2D car driving and racing game built with Python Tkinter, featuring selectable cars, multiple maps, mission-based challenges, endless driving, collision detection, and high-score tracking.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Selectable cars",
+        "Multiple maps",
+        "Mission-based challenges",
+        "Endless driving mode",
+        "Collision detection",
+        "High-score tracking"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/roadrush-2d/cover",
+      "artwork": [
+        "/images/projects/roadrush-2d/blueprint"
+      ]
+    },
+    {
+      "slug": "junosquest",
+      "repo": "junosquest",
+      "name": "junosquest",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "JavaScript"
+      ],
+      "summary": "A clean INCIA-Junos practice platform with 128 MCQs and instant feedback.",
+      "description": "A clean INCIA-Junos practice platform featuring 128 MCQs, instant feedback, explanations, question navigation, and score tracking.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "128 MCQs",
+        "Instant feedback",
+        "Explanations",
+        "Question navigation",
+        "Score tracking"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/junosquest/cover",
+      "artwork": [
+        "/images/projects/junosquest/blueprint"
+      ]
+    },
+    {
+      "slug": "mehfil",
+      "repo": "mehfil",
+      "name": "mehfil",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A smart, minimal wedding guest management platform for invitations, RSVPs and meal preferences.",
+      "description": "A smart and minimal wedding guest management platform for digital invitations, RSVP tracking, guest management, meal preferences, and attendance planning.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Digital invitations",
+        "RSVP tracking",
+        "Guest management",
+        "Meal preferences",
+        "Attendance planning"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/mehfil/cover",
+      "artwork": [
+        "/images/projects/mehfil/blueprint"
+      ]
+    },
+    {
+      "slug": "leetcode-sql-practice-automation",
+      "repo": "leetcode-sql-practice-automation",
+      "name": "leetcode-sql-practice-automation",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "summary": "A private fork that automates LeetCode SQL practice with organised files, Git branches and pull requests.",
+      "description": "Automating LeetCode SQL practice by saving solutions in organised files, creating unique Git branches, and pushing changes to GitHub for manual Pull Request creation and review.",
+      "featured": false,
+      "visibility": "private",
+      "fork": true,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Saves solutions in organised files",
+        "Creates unique Git branches",
+        "Pushes changes to GitHub for manual PR review"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/leetcode-sql-practice-automation/cover",
+      "artwork": [
+        "/images/projects/leetcode-sql-practice-automation/blueprint"
+      ]
+    },
+    {
+      "slug": "dataviz-studio",
+      "repo": "dataviz-studio",
+      "name": "dataviz-studio",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "Tkinter"
+      ],
+      "summary": "A Python Tkinter desktop app for uploading datasets, charting them and exporting visualisations.",
+      "description": "A Python Tkinter desktop application for uploading datasets, exploring data, creating customisable charts, viewing statistics, and exporting visualisations.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Upload datasets",
+        "Explore data",
+        "Customisable charts",
+        "View statistics",
+        "Export visualisations"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/dataviz-studio/cover",
+      "artwork": [
+        "/images/projects/dataviz-studio/blueprint"
+      ]
+    },
+    {
+      "slug": "rbu-classlens",
+      "repo": "RBU-ClassLens",
+      "name": "RBU-ClassLens",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A classroom resource access tracking platform showing teachers which students viewed shared materials.",
+      "description": "RBU ClassLens is a classroom resource access tracking platform that helps teachers identify which students have viewed shared study materials. The system records note access events and provides a summary view.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Tracks which students viewed shared materials",
+        "Records note access events"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/rbu-classlens/cover",
+      "artwork": [
+        "/images/projects/rbu-classlens/blueprint"
+      ]
+    },
+    {
+      "slug": "sih25070-secure-data-wiping",
+      "repo": "SIH25070-Secure-Data-Wiping",
+      "name": "SIH25070-Secure-Data-Wiping",
+      "category": "academic",
+      "appType": "other",
+      "tags": [
+        "TypeScript",
+        "Security"
+      ],
+      "summary": "A private fork exploring secure data sanitisation for Smart India Hackathon 2025.",
+      "description": "SIH 2025 PS 25070: Exploring secure data sanitisation, verified wipe certificates, and trustworthy IT asset recycling.",
+      "featured": false,
+      "visibility": "private",
+      "fork": true,
+      "badge": "Smart India Hackathon 2025 · PS 25070",
+      "problem": "SIH 2025 Problem Statement 25070: secure data sanitisation, verified wipe certificates, and trustworthy IT asset recycling.",
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Secure data sanitisation",
+        "Verified wipe certificates",
+        "Trustworthy IT asset recycling"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/sih25070-secure-data-wiping/cover",
+      "artwork": [
+        "/images/projects/sih25070-secure-data-wiping/blueprint"
+      ]
+    },
+    {
+      "slug": "arduino-rover",
+      "repo": "Arduino-Rover",
+      "name": "Arduino-Rover",
+      "category": "iot",
+      "appType": "hardware",
+      "tags": [
+        "C++",
+        "Arduino",
+        "Bluetooth"
+      ],
+      "summary": "A mobile-controlled robotic car built with Arduino Uno and Bluetooth.",
+      "description": "A mobile-controlled robotic car built with Arduino Uno and Bluetooth, featuring wireless movement control, motor driver integration, circuit simulation, and 3D design concepts.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Wireless movement control",
+        "Motor driver integration",
+        "Circuit simulation",
+        "3D design concepts"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/arduino-rover/cover",
+      "artwork": [
+        "/images/projects/arduino-rover/blueprint"
+      ]
+    },
+    {
+      "slug": "compileandconquer",
+      "repo": "CompileAndConquer",
+      "name": "CompileAndConquer",
+      "category": "dsa",
+      "appType": "notes",
+      "tags": [
+        "Java"
+      ],
+      "summary": "A collection of college-assignment and LeetCode solutions documenting a DSA journey.",
+      "description": "A collection of coding solutions to college assignments and LeetCode problems, documenting a problem-solving journey and growth in DSA.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "College assignment solutions",
+        "LeetCode solutions"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/compileandconquer/cover",
+      "artwork": [
+        "/images/projects/compileandconquer/blueprint"
+      ]
+    },
+    {
+      "slug": "securepass",
+      "repo": "securepass",
+      "name": "securepass",
+      "category": "security-tools",
+      "appType": "web",
+      "tags": [
+        "CSS"
+      ],
+      "summary": "A privacy-first password generator with strength estimation.",
+      "description": "A privacy-first password generator with cryptographically secure random password generation, customisable length, uppercase and lowercase letters, numbers, symbols, and password strength estimation.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Cryptographically secure random generation",
+        "Customisable length",
+        "Letters, numbers and symbols",
+        "Password strength estimation"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/securepass/cover",
+      "artwork": [
+        "/images/projects/securepass/blueprint"
+      ]
+    },
+    {
+      "slug": "jsonify",
+      "repo": "jsonify",
+      "name": "jsonify",
+      "category": "security-tools",
+      "appType": "web",
+      "tags": [
+        "CSS"
+      ],
+      "summary": "A lightweight, privacy-first JSON formatter and validator.",
+      "description": "A lightweight, privacy-first JSON formatter and validator with minification, one-click copy, and a sleek responsive UI. Instantly format messy JSON, validate syntax, and generate compact output.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Format JSON",
+        "Validate syntax",
+        "Minify",
+        "One-click copy",
+        "Responsive UI"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/jsonify/cover",
+      "artwork": [
+        "/images/projects/jsonify/blueprint"
+      ]
+    },
+    {
+      "slug": "rustguard",
+      "repo": "RustGuard",
+      "name": "RustGuard",
+      "category": "security-tools",
+      "appType": "other",
+      "tags": [
+        "Rust",
+        "SHA-256",
+        "JSON"
+      ],
+      "summary": "A Rust file integrity checker that uses SHA-256 hashing to detect changes in a directory.",
+      "description": "A Rust-based file integrity checker that uses SHA-256 hashing to detect modified, deleted, and newly added files in a directory. It features JSON-based baseline storage and integrity verification.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "howItWorks": [
+        "Files in a directory are hashed with SHA-256.",
+        "The hashes are stored as a JSON baseline.",
+        "Later verification compares the directory against the baseline to flag modified, deleted and newly added files."
+      ],
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "SHA-256 hashing",
+        "Detects modified, deleted and new files",
+        "JSON-based baseline storage",
+        "Integrity verification"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/rustguard/cover",
+      "artwork": [
+        "/images/projects/rustguard/blueprint"
+      ]
+    },
+    {
+      "slug": "smartattend-arduino",
+      "repo": "SmartAttend-Arduino",
+      "name": "SmartAttend-Arduino",
+      "category": "iot",
+      "appType": "hardware",
+      "tags": [
+        "Python",
+        "Arduino"
+      ],
+      "summary": "An Arduino UNO and Python smart attendance prototype with LCD, buzzer and CSV reports.",
+      "description": "An Arduino UNO and Python-based smart attendance prototype featuring LCD notifications, buzzer alerts, attendance logging, and CSV report generation.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "LCD notifications",
+        "Buzzer alerts",
+        "Attendance logging",
+        "CSV report generation"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/smartattend-arduino/cover",
+      "artwork": [
+        "/images/projects/smartattend-arduino/blueprint"
+      ]
+    },
+    {
+      "slug": "silver-giggle",
+      "repo": "silver-giggle",
+      "name": "silver-giggle",
+      "category": "other",
+      "appType": "other",
+      "tags": [],
+      "summary": "A repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/silver-giggle/cover",
+      "artwork": [
+        "/images/projects/silver-giggle/blueprint"
+      ]
+    },
+    {
+      "slug": "trushine",
+      "repo": "TruShine",
+      "name": "TruShine",
+      "category": "games-creative",
+      "appType": "desktop",
+      "tags": [],
+      "summary": "A wholesome desktop companion where two friends live on your screen.",
+      "description": "A wholesome desktop companion where two adorable friends live on your screen: walking, sleeping, playing, reacting to your cursor and sharing cute moments.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Two animated companions",
+        "Walking, sleeping and playing",
+        "Reacts to your cursor"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/trushine/cover",
+      "artwork": [
+        "/images/projects/trushine/blueprint"
+      ]
+    },
+    {
+      "slug": "smartattend-rfid-esp32",
+      "repo": "SmartAttend-RFID-ESP32",
+      "name": "SmartAttend-RFID-ESP32",
+      "category": "iot",
+      "appType": "hardware",
+      "tags": [
+        "C++",
+        "ESP32",
+        "RFID"
+      ],
+      "summary": "A smart attendance system using ESP32 and an RC522 RFID reader.",
+      "description": "Smart Attendance System using ESP32, RC522 RFID Reader, LCD Display, LEDs and Buzzer for automated attendance tracking and real-time verification.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "ESP32 + RC522 RFID reader",
+        "LCD display, LEDs and buzzer",
+        "Automated attendance tracking",
+        "Real-time verification"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/smartattend-rfid-esp32/cover",
+      "artwork": [
+        "/images/projects/smartattend-rfid-esp32/blueprint"
+      ]
+    },
+    {
+      "slug": "trafficai-smart-traffic-management-system",
+      "repo": "TrafficAI-Smart-Traffic-Management-System",
+      "name": "TrafficAI-Smart-Traffic-Management-System",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "AI"
+      ],
+      "summary": "An AI-powered traffic management system for authorities and citizens.",
+      "description": "An AI-powered Smart Traffic Management System for traffic authorities and citizens featuring traffic monitoring, congestion prediction, signal management, and emergency vehicle prioritisation.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Traffic monitoring",
+        "Congestion prediction",
+        "Signal management",
+        "Emergency vehicle prioritisation"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/trafficai-smart-traffic-management-system/cover",
+      "artwork": [
+        "/images/projects/trafficai-smart-traffic-management-system/blueprint"
+      ]
+    },
+    {
+      "slug": "civicpulse-ai",
+      "repo": "civicpulse-ai",
+      "name": "civicpulse-ai",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "AI"
+      ],
+      "summary": "An AI-powered civic grievance reporting and resolution platform for Nagpur.",
+      "description": "AI-powered civic grievance reporting and resolution platform for Nagpur. Citizens report issues using text and photos, and AI automatically classifies complaints and determines severity before routing them onward.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Report issues with text and photos",
+        "AI classifies complaints",
+        "AI determines severity",
+        "Routes complaints for resolution"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/civicpulse-ai/cover",
+      "artwork": [
+        "/images/projects/civicpulse-ai/blueprint"
+      ]
+    },
+    {
+      "slug": "bellman-ford-flight-planner",
+      "repo": "bellman-ford-flight-planner",
+      "name": "bellman-ford-flight-planner",
+      "category": "dsa",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "Bellman-Ford"
+      ],
+      "summary": "A flight route optimiser built on the Bellman-Ford algorithm.",
+      "description": "A flight route optimisation system built using the Bellman-Ford Algorithm. The project analyses flight data to find the cheapest and fastest routes between airports.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Bellman-Ford route search",
+        "Cheapest routes",
+        "Fastest routes"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/bellman-ford-flight-planner/cover",
+      "artwork": [
+        "/images/projects/bellman-ford-flight-planner/blueprint"
+      ]
+    },
+    {
+      "slug": "lal-pari-nostalgia",
+      "repo": "lal-pari-nostalgia",
+      "name": "lal-pari-nostalgia",
+      "category": "games-creative",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A nostalgic web experience inspired by Maharashtra's MSRTC Lal Pari bus.",
+      "description": "An Instagram-trending nostalgic web experience inspired by Maharashtra's iconic MSRTC Lal Pari bus, blending retro travel memories, classic melodies, and interactive storytelling.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Retro travel memories",
+        "Classic melodies",
+        "Interactive storytelling"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/lal-pari-nostalgia/cover",
+      "artwork": [
+        "/images/projects/lal-pari-nostalgia/blueprint"
+      ]
+    },
+    {
+      "slug": "signature-verification-lcs",
+      "repo": "signature-verification-lcs",
+      "name": "signature-verification-lcs",
+      "category": "dsa",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "Image Processing",
+        "LCS"
+      ],
+      "summary": "A Python handwritten signature verification system using image processing and the LCS algorithm.",
+      "description": "A Python-based handwritten signature verification system using Image Processing, Binary Matrix Conversion, Matrix Compression, and the Longest Common Subsequence (LCS) algorithm.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Image processing",
+        "Binary matrix conversion",
+        "Matrix compression",
+        "Longest Common Subsequence (LCS)"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/signature-verification-lcs/cover",
+      "artwork": [
+        "/images/projects/signature-verification-lcs/blueprint"
+      ]
+    },
+    {
+      "slug": "engineering-journey",
+      "repo": "engineering-journey",
+      "name": "engineering-journey",
+      "category": "academic",
+      "appType": "notebook",
+      "tags": [
+        "Jupyter Notebook"
+      ],
+      "summary": "A private archive of practicals, coding assignments, projects and semester-wise learning.",
+      "description": "Documenting an engineering journey through practicals, coding assignments, projects, and semester-wise learning.",
+      "featured": false,
+      "visibility": "private",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/engineering-journey/cover",
+      "artwork": [
+        "/images/projects/engineering-journey/blueprint"
+      ]
+    },
+    {
+      "slug": "divyanghitay-foundation-web",
+      "repo": "divyanghitay-foundation-web",
+      "name": "divyanghitay-foundation-web",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "JavaScript",
+        "React"
+      ],
+      "summary": "A modern, accessibility-focused React frontend for Divyanghitay Foundation NGO.",
+      "description": "A modern and accessibility-focused React frontend for Divyanghitay Foundation NGO.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Accessibility-focused",
+        "React frontend"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/divyanghitay-foundation-web/cover",
+      "artwork": [
+        "/images/projects/divyanghitay-foundation-web/blueprint"
+      ]
+    },
+    {
+      "slug": "first-contributions",
+      "repo": "first-contributions",
+      "name": "first-contributions",
+      "category": "other",
+      "appType": "other",
+      "tags": [
+        "Git"
+      ],
+      "summary": "A fork of first-contributions, which helps beginners contribute to open source.",
+      "description": "Fork of firstcontributions/first-contributions: help beginners to contribute to open source projects.",
+      "featured": false,
+      "visibility": "public",
+      "fork": true,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/first-contributions/cover",
+      "artwork": [
+        "/images/projects/first-contributions/blueprint"
+      ]
+    },
+    {
+      "slug": "fresh-start",
+      "repo": "fresh_start",
+      "name": "fresh_start",
+      "category": "other",
+      "appType": "other",
+      "tags": [
+        "CSS"
+      ],
+      "summary": "A repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/fresh-start/cover",
+      "artwork": [
+        "/images/projects/fresh-start/blueprint"
+      ]
+    },
+    {
+      "slug": "weatherwise",
+      "repo": "weatherwise",
+      "name": "weatherwise",
+      "category": "academic",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A weather web app idea born at the SB Jain College Hackathon.",
+      "description": "A weather-based web app idea born during the SB Jain College Hackathon. Initially incomplete, now developed with added features and real-time weather updates, and still evolving.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "badge": "SB Jain College Hackathon",
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Real-time weather updates",
+        "Evolved after the hackathon"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": 2
+      },
+      "cover": "/images/projects/weatherwise/cover",
+      "artwork": [
+        "/images/projects/weatherwise/blueprint"
+      ]
+    },
+    {
+      "slug": "thirteen-chronicles",
+      "repo": "thirteen-chronicles",
+      "name": "thirteen-chronicles",
+      "category": "games-creative",
+      "appType": "other",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "Thirteen souls, countless memories, one unforgettable journey.",
+      "description": "Thirteen souls, countless memories, one unforgettable journey.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/thirteen-chronicles/cover",
+      "artwork": [
+        "/images/projects/thirteen-chronicles/blueprint"
+      ]
+    },
+    {
+      "slug": "blood-cancer-classification-webapp",
+      "repo": "blood-cancer-classification_WebApp",
+      "name": "blood-cancer-classification_WebApp",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "Python",
+        "Deep Learning",
+        "Grad-CAM"
+      ],
+      "summary": "An AI-powered web app that classifies blood cell images into 4 cancer categories.",
+      "description": "Blood Cancer Classification Web App: an AI-powered medical application that classifies blood cell images into 4 cancer categories using deep learning, with Grad-CAM visualisation for model interpretability.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Classifies blood cell images into 4 cancer categories",
+        "Deep-learning model",
+        "Grad-CAM visualisation"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/blood-cancer-classification-webapp/cover",
+      "artwork": [
+        "/images/projects/blood-cancer-classification-webapp/blueprint"
+      ]
+    },
+    {
+      "slug": "web-harmonium",
+      "repo": "web-harmonium",
+      "name": "web-harmonium",
+      "category": "games-creative",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "Web Audio API"
+      ],
+      "summary": "A web-based harmonium built with Next.js, React and the Web Audio API.",
+      "description": "A modern web-based harmonium built with Next.js, React, and Web Audio API. Play musical notes using keyboard or touch with real-time synthesis, volume control, and responsive UI.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Keyboard and touch input",
+        "Real-time synthesis",
+        "Volume control",
+        "Responsive UI"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/web-harmonium/cover",
+      "artwork": [
+        "/images/projects/web-harmonium/blueprint"
+      ]
+    },
+    {
+      "slug": "blood-cancer-classification-training",
+      "repo": "blood-cancer-classification-training",
+      "name": "blood-cancer-classification-training",
+      "category": "ai-ml",
+      "appType": "notebook",
+      "tags": [
+        "Jupyter Notebook",
+        "Deep Learning",
+        "CNN",
+        "ResNet152",
+        "EfficientNet",
+        "DenseNet121"
+      ],
+      "summary": "The deep-learning training pipeline for blood cancer classification.",
+      "description": "Deep learning training pipeline for blood cancer classification using CNN architectures (ResNet152, EfficientNet, DenseNet121) with data augmentation, model comparison, and performance evaluation.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "CNN architectures: ResNet152, EfficientNet, DenseNet121",
+        "Data augmentation",
+        "Model comparison",
+        "Performance evaluation"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/blood-cancer-classification-training/cover",
+      "artwork": [
+        "/images/projects/blood-cancer-classification-training/blueprint"
+      ]
+    },
+    {
+      "slug": "dermnet-skin-disease-classification",
+      "repo": "dermnet-skin-disease-classification",
+      "name": "dermnet-skin-disease-classification",
+      "category": "ai-ml",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "Deep Learning",
+        "EfficientNetB4",
+        "ViT",
+        "ResNet"
+      ],
+      "summary": "A final-year project classifying skin diseases with 10 deep-learning models on DermNet.",
+      "description": "Final year project: skin disease classification using 10 deep learning models (EfficientNetB4, ViT, ResNet, etc.) trained on the DermNet dataset.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "10 deep-learning models compared",
+        "Trained on the DermNet dataset"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/dermnet-skin-disease-classification/cover",
+      "artwork": [
+        "/images/projects/dermnet-skin-disease-classification/blueprint"
+      ]
+    },
+    {
+      "slug": "deeptransfer-garbage-classification",
+      "repo": "DeepTransfer-Garbage-Classification",
+      "name": "DeepTransfer-Garbage-Classification",
+      "category": "ai-ml",
+      "appType": "notebook",
+      "tags": [
+        "Deep Learning",
+        "Transfer Learning",
+        "CNN"
+      ],
+      "summary": "Multi-class garbage classification with transfer learning.",
+      "description": "A deep learning project using transfer learning for multi-class garbage classification. It evaluates pretrained CNN models, fine-tuning strategies, and learning rate impact while comparing performance.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Pretrained CNN models",
+        "Fine-tuning strategies",
+        "Learning-rate impact",
+        "Performance comparison"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/deeptransfer-garbage-classification/cover",
+      "artwork": [
+        "/images/projects/deeptransfer-garbage-classification/blueprint"
+      ]
+    },
+    {
+      "slug": "readme-studio",
+      "repo": "README-Studio",
+      "name": "README-Studio",
+      "category": "security-tools",
+      "appType": "web",
+      "tags": [
+        "React"
+      ],
+      "summary": "A React app for designing eye-catching GitHub READMEs with live previews.",
+      "description": "README-Studio is a modern React app that lets developers design eye-catching GitHub READMEs with live previews, badges, tech stack icons, and downloadable markdown.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Live preview",
+        "Badges",
+        "Tech stack icons",
+        "Downloadable markdown"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/readme-studio/cover",
+      "artwork": [
+        "/images/projects/readme-studio/blueprint"
+      ]
+    },
+    {
+      "slug": "trushna",
+      "repo": "TRUSHNA",
+      "name": "TRUSHNA",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Genkit"
+      ],
+      "summary": "A voice-enabled AI assistant built with Next.js and Google Genkit.",
+      "description": "An intelligent, voice-enabled AI assistant built with Next.js and powered by Google Genkit. Trushna lets you control your world through natural voice commands with a futuristic cyberpunk interface.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Natural voice commands",
+        "Powered by Google Genkit",
+        "Cyberpunk interface"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": 1
+      },
+      "cover": "/images/projects/trushna/cover",
+      "artwork": [
+        "/images/projects/trushna/blueprint"
+      ]
+    },
+    {
+      "slug": "vastraverse-online-clothing-shopping-system",
+      "repo": "VastraVerse_Online_Clothing_Shopping_System",
+      "name": "VastraVerse_Online_Clothing_Shopping_System",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A full-stack online clothing store connecting traditional Indian fashion with modern shopping.",
+      "description": "VastraVerse is a TypeScript-based full-stack web application that allows users to browse, add, and purchase clothes online, connecting traditional Indian fashion with modern technology.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Browse clothes",
+        "Add to cart and purchase",
+        "Full-stack TypeScript"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": 1
+      },
+      "cover": "/images/projects/vastraverse-online-clothing-shopping-system/cover",
+      "artwork": [
+        "/images/projects/vastraverse-online-clothing-shopping-system/blueprint"
+      ]
+    },
+    {
+      "slug": "super-duper",
+      "repo": "super-duper",
+      "name": "super-duper",
+      "category": "other",
+      "appType": "other",
+      "tags": [],
+      "summary": "A repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/super-duper/cover",
+      "artwork": [
+        "/images/projects/super-duper/blueprint"
+      ]
+    },
+    {
+      "slug": "snapcut-bg",
+      "repo": "SnapCut-BG",
+      "name": "SnapCut-BG",
+      "category": "ai-ml",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "AI"
+      ],
+      "summary": "A Python tool that removes image backgrounds automatically using AI.",
+      "description": "SnapCut-BG is a Python-based tool that automatically removes image backgrounds using AI, generating clean and transparent images with minimal effort.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Automatic background removal",
+        "Transparent output images"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/snapcut-bg/cover",
+      "artwork": [
+        "/images/projects/snapcut-bg/blueprint"
+      ]
+    },
+    {
+      "slug": "qr-code-generator-python",
+      "repo": "qr-code-generator-python",
+      "name": "qr-code-generator-python",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "QR Code"
+      ],
+      "summary": "A QR code generator written in Python.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/qr-code-generator-python/cover",
+      "artwork": [
+        "/images/projects/qr-code-generator-python/blueprint"
+      ]
+    },
+    {
+      "slug": "sem-v",
+      "repo": "SEM-V",
+      "name": "SEM-V",
+      "category": "other",
+      "appType": "notebook",
+      "tags": [
+        "Jupyter Notebook"
+      ],
+      "summary": "A Jupyter Notebook repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/sem-v/cover",
+      "artwork": [
+        "/images/projects/sem-v/blueprint"
+      ]
+    },
+    {
+      "slug": "ge-exam2-0",
+      "repo": "GE_EXAM2.0",
+      "name": "GE_EXAM2.0",
+      "category": "other",
+      "appType": "other",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A TypeScript repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/ge-exam2-0/cover",
+      "artwork": [
+        "/images/projects/ge-exam2-0/blueprint"
+      ]
+    },
+    {
+      "slug": "pdf-mcq-exam-gui-py",
+      "repo": "pdf-mcq-exam-gui-py",
+      "name": "pdf-mcq-exam-gui-py",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "GUI"
+      ],
+      "summary": "A Python GUI that reads MCQs from a PDF and runs an interactive exam.",
+      "description": "A Python-based GUI application that reads MCQs from a PDF file and conducts an interactive exam with question navigation, scoring, skip functionality, and real-time status tracking.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Reads MCQs from a PDF",
+        "Question navigation",
+        "Scoring",
+        "Skip functionality",
+        "Real-time status tracking"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/pdf-mcq-exam-gui-py/cover",
+      "artwork": [
+        "/images/projects/pdf-mcq-exam-gui-py/blueprint"
+      ]
+    },
+    {
+      "slug": "crashcourse",
+      "repo": "CrashCourse",
+      "name": "CrashCourse",
+      "category": "dsa",
+      "appType": "notes",
+      "tags": [
+        "Java"
+      ],
+      "summary": "Exam-oriented Java notes, important concepts and solved programs.",
+      "description": "Exam-oriented Java notes, important concepts, and solved programs for quick revision.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Java notes",
+        "Solved programs"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/crashcourse/cover",
+      "artwork": [
+        "/images/projects/crashcourse/blueprint"
+      ]
+    },
+    {
+      "slug": "im-mcq-exam-app",
+      "repo": "IM_mcq-exam-app",
+      "name": "IM_mcq-exam-app",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "An exam app with 200 questions from IM Units 3–6 (PT-2).",
+      "description": "Exam app with 200 questions from IM Units 3–6 (PT-2).",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "200 questions"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/im-mcq-exam-app/cover",
+      "artwork": [
+        "/images/projects/im-mcq-exam-app/blueprint"
+      ]
+    },
+    {
+      "slug": "ge-civil",
+      "repo": "GE_CIVIL",
+      "name": "GE_CIVIL",
+      "category": "other",
+      "appType": "other",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A TypeScript repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/ge-civil/cover",
+      "artwork": [
+        "/images/projects/ge-civil/blueprint"
+      ]
+    },
+    {
+      "slug": "api-powered-quiz-app",
+      "repo": "api-powered-quiz-app",
+      "name": "api-powered-quiz-app",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "Tkinter",
+        "Open Trivia DB",
+        "CSV"
+      ],
+      "summary": "A Tkinter quiz app powered by the Open Trivia Database API.",
+      "description": "A Python Quiz Application powered by the Open Trivia Database API. Built with Tkinter GUI, it fetches live questions, tracks user answers, calculates scores, and stores quiz history in CSV.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Live questions from Open Trivia DB",
+        "Tracks answers and scores",
+        "Quiz history stored in CSV"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/api-powered-quiz-app/cover",
+      "artwork": [
+        "/images/projects/api-powered-quiz-app/blueprint"
+      ]
+    },
+    {
+      "slug": "alpha-04",
+      "repo": "alpha-04",
+      "name": "alpha-04",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MySQL"
+      ],
+      "summary": "A VastraVerse full-stack clothing shopping app built with React, Node.js, Express and MySQL.",
+      "description": "VastraVerse is a full-stack online clothing shopping web application built using TypeScript, React, Node.js, Express, and MySQL. It blends traditional Indian fashion elements with modern technology.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/alpha-04/cover",
+      "artwork": [
+        "/images/projects/alpha-04/blueprint"
+      ]
+    },
+    {
+      "slug": "trivia-quiz-stats-app",
+      "repo": "trivia-quiz-stats-app",
+      "name": "trivia-quiz-stats-app",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "Tkinter",
+        "Pandas",
+        "SciPy"
+      ],
+      "summary": "A Python desktop quiz with live trivia questions and statistical analysis.",
+      "description": "A Python desktop quiz application with live trivia questions and statistical analysis using Tkinter, Pandas, and SciPy.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Live trivia questions",
+        "Statistical analysis"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/trivia-quiz-stats-app/cover",
+      "artwork": [
+        "/images/projects/trivia-quiz-stats-app/blueprint"
+      ]
+    },
+    {
+      "slug": "pretty",
+      "repo": "Pretty",
+      "name": "Pretty",
+      "category": "other",
+      "appType": "other",
+      "tags": [],
+      "summary": "Open discussions repository.",
+      "description": "Pretty — Open Discussions.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/pretty/cover",
+      "artwork": [
+        "/images/projects/pretty/blueprint"
+      ]
+    },
+    {
+      "slug": "medisafe-health-locker",
+      "repo": "medisafe-health-locker",
+      "name": "medisafe-health-locker",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Firebase",
+        "Supabase",
+        "OCR",
+        "GenAI"
+      ],
+      "summary": "An AI-powered health record locker and winner at SuPrathon 2K25.",
+      "description": "Winner at SuPrathon 2K25. MediSafe is an AI-powered Health Record Locker built with Next.js, Firebase and Supabase. Store, tag and share documents securely using OCR, QR access and GenAI health insights.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "badge": "Winner · SuPrathon 2K25",
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Secure document storage",
+        "Tagging and sharing",
+        "OCR",
+        "QR access",
+        "GenAI health insights"
+      ],
+      "snapshot": {
+        "stars": 7,
+        "forks": 3
+      },
+      "cover": "/images/projects/medisafe-health-locker/cover",
+      "artwork": [
+        "/images/projects/medisafe-health-locker/blueprint"
+      ]
+    },
+    {
+      "slug": "chasing-curves",
+      "repo": "Chasing-Curves",
+      "name": "Chasing-Curves",
+      "category": "games-creative",
+      "appType": "game",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "summary": "An endless car-driving browser game with infinite road and day-night cycles.",
+      "description": "Chasing Curves is an endless car driving browser game that combines infinite road, curves, parallax backgrounds, day-night cycles, and smooth controls. Built with HTML, CSS, and JavaScript.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Infinite road",
+        "Curves",
+        "Parallax backgrounds",
+        "Day-night cycles",
+        "Smooth controls"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/chasing-curves/cover",
+      "artwork": [
+        "/images/projects/chasing-curves/blueprint"
+      ]
+    },
+    {
+      "slug": "quizapp",
+      "repo": "QUIZapp",
+      "name": "QUIZapp",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "Open Trivia DB"
+      ],
+      "summary": "A desktop quiz app using Open Trivia DB with performance statistics.",
+      "description": "A desktop quiz application that fetches live questions from the Open Trivia Database API and provides detailed performance statistics using advanced statistical analysis.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Live questions",
+        "Detailed performance statistics"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/quizapp/cover",
+      "artwork": [
+        "/images/projects/quizapp/blueprint"
+      ]
+    },
+    {
+      "slug": "auto-pr-bot",
+      "repo": "auto-pr-bot",
+      "name": "auto-pr-bot",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "PyGithub"
+      ],
+      "summary": "A Python bot that creates commits and pull requests on GitHub using PyGithub.",
+      "description": "A Python automation bot that automatically creates commits and pull requests on GitHub using the PyGithub library.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Automatic commits",
+        "Automatic pull requests"
+      ],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/auto-pr-bot/cover",
+      "artwork": [
+        "/images/projects/auto-pr-bot/blueprint"
+      ]
+    },
+    {
+      "slug": "pyguess",
+      "repo": "pyguess",
+      "name": "pyguess",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python"
+      ],
+      "summary": "An interactive Python output-prediction quiz.",
+      "description": "An interactive Python Output Prediction Quiz that challenges users to guess the result of short Python code snippets. Features instant explanations, randomised questions, and score tracking.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Instant explanations",
+        "Randomised questions",
+        "Score tracking"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/pyguess/cover",
+      "artwork": [
+        "/images/projects/pyguess/blueprint"
+      ]
+    },
+    {
+      "slug": "py-project",
+      "repo": "py-project-",
+      "name": "py-project-",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python"
+      ],
+      "summary": "A private Python repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "private",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/py-project/cover",
+      "artwork": [
+        "/images/projects/py-project/blueprint"
+      ]
+    },
+    {
+      "slug": "bin-bash",
+      "repo": "bin-bash",
+      "name": "bin-bash",
+      "category": "other",
+      "appType": "other",
+      "tags": [
+        "Python"
+      ],
+      "summary": "A repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/bin-bash/cover",
+      "artwork": [
+        "/images/projects/bin-bash/blueprint"
+      ]
+    },
+    {
+      "slug": "weatherwise-2-0",
+      "repo": "WeatherWise-2.0",
+      "name": "WeatherWise-2.0",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Leaflet",
+        "Mapbox"
+      ],
+      "summary": "A fork of a smart weather assistant with AI summaries and a shelter/hospital map.",
+      "description": "A smart weather assistant web app with real-time forecasts, AI-generated summaries, mood-based music, clothing and food suggestions, health tips, and a nearby shelter/hospital map (Leaflet.js + Mapbox).",
+      "featured": false,
+      "visibility": "public",
+      "fork": true,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Real-time forecasts",
+        "AI-generated summaries",
+        "Mood-based music",
+        "Clothing and food suggestions",
+        "Health tips",
+        "Nearby shelter/hospital map"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/weatherwise-2-0/cover",
+      "artwork": [
+        "/images/projects/weatherwise-2-0/blueprint"
+      ]
+    },
+    {
+      "slug": "medisafe-pro-v2",
+      "repo": "medisafe_pro-V2",
+      "name": "medisafe_pro-V2",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Supabase"
+      ],
+      "summary": "An advanced full-stack health document management system with AI prescription verification.",
+      "description": "MediSafe Pro V2 is an advanced full-stack health document management system. It offers AI-based prescription verification, secure document storage with Supabase, and real-time reminders.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "AI-based prescription verification",
+        "Secure storage with Supabase",
+        "Real-time reminders"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/medisafe-pro-v2/cover",
+      "artwork": [
+        "/images/projects/medisafe-pro-v2/blueprint"
+      ]
+    },
+    {
+      "slug": "saarthi-pwa",
+      "repo": "saarthi-PWA",
+      "name": "saarthi-PWA",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Firebase",
+        "Leaflet"
+      ],
+      "summary": "An AI-powered accessibility guide to discover, review and share inclusive places.",
+      "description": "Saarthi: an AI-powered accessibility guide to discover, review, and share inclusive places, built with Next.js, Firebase and Leaflet.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Discover inclusive places",
+        "Review and share places",
+        "Map built with Leaflet"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": 1
+      },
+      "cover": "/images/projects/saarthi-pwa/cover",
+      "artwork": [
+        "/images/projects/saarthi-pwa/blueprint"
+      ]
+    },
+    {
+      "slug": "healthbridge-portal",
+      "repo": "healthbridge_portal",
+      "name": "healthbridge_portal",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "QR"
+      ],
+      "summary": "A unified patient portal for small clinics with role-based dashboards.",
+      "description": "HealthBridge: a unified patient portal for small clinics with role-based dashboards for Patients, Doctors, and Admins. Features include appointment booking, prescription and report management, and QR-based access.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Role-based dashboards for Patients, Doctors and Admins",
+        "Appointment booking",
+        "Prescription and report management",
+        "QR-based features"
+      ],
+      "snapshot": {
+        "stars": 16,
+        "forks": 1
+      },
+      "cover": "/images/projects/healthbridge-portal/cover",
+      "artwork": [
+        "/images/projects/healthbridge-portal/blueprint"
+      ]
+    },
+    {
+      "slug": "pdf2quiz",
+      "repo": "pdf2quiz",
+      "name": "pdf2quiz",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "An interactive quiz generator that turns PDF question sets into online quizzes.",
+      "description": "An interactive quiz generator that transforms PDF question sets into a dynamic online quiz experience. Users can upload their own PDFs and choose between random or sequential question order.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Upload your own PDFs",
+        "Random or sequential order",
+        "Skip questions"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/pdf2quiz/cover",
+      "artwork": [
+        "/images/projects/pdf2quiz/blueprint"
+      ]
+    },
+    {
+      "slug": "dept-hub",
+      "repo": "Dept-HUB",
+      "name": "Dept-HUB",
+      "category": "other",
+      "appType": "other",
+      "tags": [],
+      "summary": "A repository whose description reads “Make something”.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/dept-hub/cover",
+      "artwork": [
+        "/images/projects/dept-hub/blueprint"
+      ]
+    },
+    {
+      "slug": "student-management",
+      "repo": "student-management",
+      "name": "student-management",
+      "category": "dsa",
+      "appType": "other",
+      "tags": [
+        "C++"
+      ],
+      "summary": "A C++ console-based student management system using file handling.",
+      "description": "A simple C++ console-based Student Management System. Supports adding, viewing, and deleting student records using file handling. Great for learning basic CRUD operations.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Add student records",
+        "View records",
+        "Delete records",
+        "File handling"
+      ],
+      "snapshot": {
+        "stars": 5,
+        "forks": null
+      },
+      "cover": "/images/projects/student-management/cover",
+      "artwork": [
+        "/images/projects/student-management/blueprint"
+      ]
+    },
+    {
+      "slug": "saarthi-app",
+      "repo": "saarthi-app",
+      "name": "saarthi-app",
+      "category": "other",
+      "appType": "mobile",
+      "tags": [
+        "Dart"
+      ],
+      "summary": "An accessibility-focused app for finding nearby ramps, elevators and accessible washrooms.",
+      "description": "Saarthi is an accessibility-focused app that helps differently-abled users find nearby places with ramps, elevators, and accessible washrooms, with smart filters and community reviews.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Find places with ramps, elevators and accessible washrooms",
+        "Smart filters",
+        "Community reviews"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/saarthi-app/cover",
+      "artwork": [
+        "/images/projects/saarthi-app/blueprint"
+      ]
+    },
+    {
+      "slug": "examify-ts",
+      "repo": "examify-ts",
+      "name": "examify-ts",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "React",
+        "TypeScript"
+      ],
+      "summary": "An interactive MCQ exam web app with 213 questions.",
+      "description": "Interactive MCQ Exam Web App built with React + TypeScript. Features 213 questions with instant feedback, score tracking, and a progress bar.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "213 questions",
+        "Instant feedback",
+        "Score tracking",
+        "Progress bar"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/examify-ts/cover",
+      "artwork": [
+        "/images/projects/examify-ts/blueprint"
+      ]
+    },
+    {
+      "slug": "tkinter-calculator",
+      "repo": "tkinter-calculator",
+      "name": "tkinter-calculator",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "Tkinter"
+      ],
+      "summary": "A GUI calculator built with Python Tkinter.",
+      "description": "Simple Calculator using Python Tkinter. A GUI calculator with basic operations (add, subtract, multiply, divide), button click events and error handling.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Add, subtract, multiply, divide",
+        "Button click events",
+        "Error handling"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/tkinter-calculator/cover",
+      "artwork": [
+        "/images/projects/tkinter-calculator/blueprint"
+      ]
+    },
+    {
+      "slug": "localbill-gst-invoice-maker",
+      "repo": "LocalBill-GST-Invoice-Maker",
+      "name": "LocalBill-GST-Invoice-Maker",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python",
+        "CSV"
+      ],
+      "summary": "A GST invoice generator for local businesses with CSV export.",
+      "description": "A simple, efficient GST invoice generator for local businesses. Create, manage, and export invoices in CSV format. Includes tools for batch processing and automated commit tracking.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Create and manage invoices",
+        "CSV export",
+        "Batch processing",
+        "Automated commit tracking"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/localbill-gst-invoice-maker/cover",
+      "artwork": [
+        "/images/projects/localbill-gst-invoice-maker/blueprint"
+      ]
+    },
+    {
+      "slug": "kolam-artistry-hub",
+      "repo": "kolam-artistry-hub",
+      "name": "kolam-artistry-hub",
+      "category": "academic",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A Smart India Hackathon prototype for exploring, creating and preserving Kolam art.",
+      "description": "Kolam Artistry Hub is a prototype developed for Smart India Hackathon (SIH), focused on exploring, creating, and preserving traditional Kolam art through an interactive platform.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "badge": "Smart India Hackathon",
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Explore Kolam art",
+        "Create Kolam art",
+        "Preserve traditional art"
+      ],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/kolam-artistry-hub/cover",
+      "artwork": [
+        "/images/projects/kolam-artistry-hub/blueprint"
+      ]
+    },
+    {
+      "slug": "ideas",
+      "repo": "ideas",
+      "name": "ideas",
+      "category": "other",
+      "appType": "other",
+      "tags": [],
+      "summary": "A repository with no description yet.",
+      "description": "",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/ideas/cover",
+      "artwork": [
+        "/images/projects/ideas/blueprint"
+      ]
+    },
+    {
+      "slug": "yogi-portfolio",
+      "repo": "yogi-portfolio",
+      "name": "yogi-portfolio",
+      "category": "web",
+      "appType": "web",
+      "tags": [],
+      "summary": "A private personal portfolio website showcasing projects and skills.",
+      "description": "Personal portfolio website showcasing projects, skills, and more.",
+      "featured": false,
+      "visibility": "private",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/yogi-portfolio/cover",
+      "artwork": [
+        "/images/projects/yogi-portfolio/blueprint"
+      ]
+    },
+    {
+      "slug": "streamhub-netflix-clone",
+      "repo": "streamhub-netflix-clone",
+      "name": "streamhub-netflix-clone",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "summary": "A Netflix clone with a responsive hero section and interactive FAQ.",
+      "description": "A modern Netflix Clone built with HTML, CSS, and JavaScript. Features include a responsive hero section with trending movies, an interactive FAQ with collapsible answers, and a device compatibility showcase.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Responsive hero section",
+        "Trending movies",
+        "Collapsible FAQ",
+        "Device compatibility showcase"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/streamhub-netflix-clone/cover",
+      "artwork": [
+        "/images/projects/streamhub-netflix-clone/blueprint"
+      ]
+    },
+    {
+      "slug": "the-project-vault",
+      "repo": "the-project-vault",
+      "name": "the-project-vault",
+      "category": "other",
+      "appType": "notes",
+      "tags": [],
+      "summary": "A curated vault of 40+ projects across AI, Web, HealthTech, Games and more.",
+      "description": "A curated vault of 40+ projects across AI, Web, HealthTech, Games & more.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 2,
+        "forks": null
+      },
+      "cover": "/images/projects/the-project-vault/cover",
+      "artwork": [
+        "/images/projects/the-project-vault/blueprint"
+      ]
+    },
+    {
+      "slug": "rajya-bazaar",
+      "repo": "rajya-bazaar",
+      "name": "rajya-bazaar",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js"
+      ],
+      "summary": "An e-commerce platform celebrating Marathi heritage.",
+      "description": "A modern e-commerce platform celebrating Marathi heritage through authentic handicrafts, regal attire, and historical artifacts. Built with Next.js and TypeScript.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/rajya-bazaar/cover",
+      "artwork": [
+        "/images/projects/rajya-bazaar/blueprint"
+      ]
+    },
+    {
+      "slug": "vaulthub",
+      "repo": "VaultHub",
+      "name": "VaultHub",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Firebase",
+        "Genkit"
+      ],
+      "summary": "An intelligent document vault with AI categorisation and conversational Q&A.",
+      "description": "An intelligent document vault built with Next.js, Firebase, and Google's Genkit. Securely upload, manage, and interact with your documents using AI-powered categorisation and conversational Q&A.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Secure upload and management",
+        "AI-powered categorisation",
+        "Conversational Q&A"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/vaulthub/cover",
+      "artwork": [
+        "/images/projects/vaulthub/blueprint"
+      ]
+    },
+    {
+      "slug": "smart-expense-tracker",
+      "repo": "smart-expense-tracker",
+      "name": "smart-expense-tracker",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Chart.js"
+      ],
+      "summary": "A React + TypeScript expense tracker with budget planning and analytics.",
+      "description": "A modern React + TypeScript expense tracker with budget planning, real-time visual analytics, and dark mode. Built with TailwindCSS, Chart.js, and LocalStorage.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Budget planning",
+        "Real-time visual analytics",
+        "Dark mode",
+        "LocalStorage persistence"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/smart-expense-tracker/cover",
+      "artwork": [
+        "/images/projects/smart-expense-tracker/blueprint"
+      ]
+    },
+    {
+      "slug": "my-portfolio",
+      "repo": "My-Portfolio",
+      "name": "My-Portfolio",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "summary": "A private Next.js portfolio showcasing projects, skills, resume and contact.",
+      "description": "A personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Showcases projects, skills, resume, and contact.",
+      "featured": false,
+      "visibility": "private",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": null,
+        "forks": null
+      },
+      "cover": "/images/projects/my-portfolio/cover",
+      "artwork": [
+        "/images/projects/my-portfolio/blueprint"
+      ]
+    },
+    {
+      "slug": "mediqueue-sih1620-opd-management",
+      "repo": "mediqueue-sih1620-opd-management",
+      "name": "mediqueue-sih1620-opd-management",
+      "category": "academic",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A SIH 2024 demo for OPD queuing and bed availability.",
+      "description": "A demo solution for SIH 2024 (Problem ID: SIH1620), built with mock data. MediQueue optimises OPD appointments.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "badge": "SIH 2024 · SIH1620",
+      "problem": "SIH 2024 Problem ID SIH1620: queuing models in OPDs, bed availability and admission of patients.",
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Built with mock data",
+        "OPD appointment optimisation"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/mediqueue-sih1620-opd-management/cover",
+      "artwork": [
+        "/images/projects/mediqueue-sih1620-opd-management/blueprint"
+      ]
+    },
+    {
+      "slug": "pathfinder-ai-sih1781",
+      "repo": "Pathfinder-AI-sih1781",
+      "name": "Pathfinder-AI-sih1781",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "AI"
+      ],
+      "summary": "An AI-powered personalised career guidance system built for SIH 2024.",
+      "description": "Pathfinder AI: an AI-powered personalised career guidance system developed for SIH 2024 (Problem ID: 1781). Recommends ideal career paths based on user skills, interests, and academic profile.",
+      "featured": true,
+      "visibility": "public",
+      "fork": false,
+      "badge": "SIH 2024 · 1781",
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Personalised career guidance",
+        "Uses skills, interests and academic profile"
+      ],
+      "snapshot": {
+        "stars": 5,
+        "forks": null
+      },
+      "cover": "/images/projects/pathfinder-ai-sih1781/cover",
+      "artwork": [
+        "/images/projects/pathfinder-ai-sih1781/blueprint"
+      ]
+    },
+    {
+      "slug": "rezoomai",
+      "repo": "RezoomAI",
+      "name": "RezoomAI",
+      "category": "ai-ml",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Gemini"
+      ],
+      "summary": "An AI resume refinement tool powered by Gemini.",
+      "description": "RezoomAI is an AI-powered resume refinement tool that analyses and enhances your resume using Gemini. Upload your resume and receive smart, personalised feedback.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Resume analysis",
+        "Gemini-powered feedback"
+      ],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/rezoomai/cover",
+      "artwork": [
+        "/images/projects/rezoomai/blueprint"
+      ]
+    },
+    {
+      "slug": "eventplanner",
+      "repo": "eventplanner",
+      "name": "eventplanner",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "summary": "An event management MVP built with Next.js, Tailwind CSS and Firebase.",
+      "description": "Event Planner MVP: a modern event management platform built using Next.js, Tailwind CSS, and Firebase. Designed and developed by Yogendra Bhange and Yash Dudhe with AI-based content creation support.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Event management",
+        "AI-based content creation support"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/eventplanner/cover",
+      "artwork": [
+        "/images/projects/eventplanner/blueprint"
+      ]
+    },
+    {
+      "slug": "smart-farming-dashboard",
+      "repo": "smart-farming-dashboard",
+      "name": "smart-farming-dashboard",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "TypeScript"
+      ],
+      "summary": "A web dashboard for farmers to monitor soil moisture, weather and irrigation.",
+      "description": "A web-based smart farming dashboard for farmers to monitor soil moisture, weather, and irrigation data using real-time sensor inputs. Includes crop recommendations and analytics.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Soil moisture, weather and irrigation monitoring",
+        "Real-time sensor inputs",
+        "Crop recommendations",
+        "Analytics"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/smart-farming-dashboard/cover",
+      "artwork": [
+        "/images/projects/smart-farming-dashboard/blueprint"
+      ]
+    },
+    {
+      "slug": "mini-ecommerce",
+      "repo": "mini-ecommerce",
+      "name": "mini-ecommerce",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "summary": "A mini e-commerce site built with Flask and MySQL.",
+      "description": "Mini E-commerce Website built with Flask, MySQL, HTML, CSS, and JavaScript. Features product listing, cart, checkout, an admin panel for managing products, and order tracking.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Product listing",
+        "Cart and checkout",
+        "Admin panel",
+        "Order tracking"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/mini-ecommerce/cover",
+      "artwork": [
+        "/images/projects/mini-ecommerce/blueprint"
+      ]
+    },
+    {
+      "slug": "quiz-app",
+      "repo": "quiz-app",
+      "name": "quiz-app",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python"
+      ],
+      "summary": "A Python quiz app covering Science, Math and History.",
+      "description": "Quiz Application built using Python with multiple-choice questions across three main categories: Science, Math, and History. Supports questions of different difficulty.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Science, Math and History categories",
+        "Multiple-choice questions"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/quiz-app/cover",
+      "artwork": [
+        "/images/projects/quiz-app/blueprint"
+      ]
+    },
+    {
+      "slug": "feedback-form-flask",
+      "repo": "feedback-form-flask",
+      "name": "feedback-form-flask",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "Python",
+        "Flask",
+        "HTML",
+        "CSS",
+        "MySQL"
+      ],
+      "summary": "A web feedback form built with Flask and MySQL.",
+      "description": "A web-based feedback form using Flask, HTML, CSS, and MySQL. It collects user input and stores it in a database.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Collects user input",
+        "Stores it in a database"
+      ],
+      "snapshot": {
+        "stars": 1,
+        "forks": null
+      },
+      "cover": "/images/projects/feedback-form-flask/cover",
+      "artwork": [
+        "/images/projects/feedback-form-flask/blueprint"
+      ]
+    },
+    {
+      "slug": "complaint-management-system",
+      "repo": "complaint-management-system",
+      "name": "complaint-management-system",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "A Flask + MySQL complaint system with student and admin roles.",
+      "description": "Complaint Management System built using Flask, MySQL, HTML/CSS. Students can register and file complaints, while Admin/Staff can view and update their status.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Student registration and complaint filing",
+        "Admin/Staff status updates",
+        "Role-based login",
+        "Form validation"
+      ],
+      "snapshot": {
+        "stars": 5,
+        "forks": null
+      },
+      "cover": "/images/projects/complaint-management-system/cover",
+      "artwork": [
+        "/images/projects/complaint-management-system/blueprint"
+      ]
+    },
+    {
+      "slug": "campusconnect",
+      "repo": "campusconnect",
+      "name": "campusconnect",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "Python",
+        "Django"
+      ],
+      "summary": "A Django college management system with full CRUD for student records.",
+      "description": "A Django-based College Management System with full CRUD operations for managing student records, including listing, add, update, and delete using templates and forms.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Student listing",
+        "Add, update and delete",
+        "Templates and forms"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/campusconnect/cover",
+      "artwork": [
+        "/images/projects/campusconnect/blueprint"
+      ]
+    },
+    {
+      "slug": "python-tkinter-projects",
+      "repo": "python-tkinter-projects",
+      "name": "python-tkinter-projects",
+      "category": "python-automation",
+      "appType": "desktop",
+      "tags": [
+        "Python",
+        "Tkinter"
+      ],
+      "summary": "A collection of GUI apps built with Python's Tkinter library.",
+      "description": "A collection of GUI applications built using Python's Tkinter library, featuring interactive desktop windows, modern interfaces, event handling, and user-friendly designs.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/python-tkinter-projects/cover",
+      "artwork": [
+        "/images/projects/python-tkinter-projects/blueprint"
+      ]
+    },
+    {
+      "slug": "web-development-projects",
+      "repo": "web-development-projects",
+      "name": "web-development-projects",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "HTML",
+        "CSS"
+      ],
+      "summary": "A collection of HTML5 and CSS3 web development projects.",
+      "description": "A collection of web development projects showcasing HTML5 and CSS3 implementations, responsive designs, modern layouts, and interactive user interfaces.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/web-development-projects/cover",
+      "artwork": [
+        "/images/projects/web-development-projects/blueprint"
+      ]
+    },
+    {
+      "slug": "python-mini-projects",
+      "repo": "python-mini-projects",
+      "name": "python-mini-projects",
+      "category": "python-automation",
+      "appType": "script",
+      "tags": [
+        "Python"
+      ],
+      "summary": "A collection of Python mini-projects across data analysis, automation, scraping and GUIs.",
+      "description": "A collection of Python programming projects demonstrating various concepts and applications, including data analysis, automation, web scraping and GUI applications.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/python-mini-projects/cover",
+      "artwork": [
+        "/images/projects/python-mini-projects/blueprint"
+      ]
+    },
+    {
+      "slug": "database-projects",
+      "repo": "database-projects",
+      "name": "database-projects",
+      "category": "other",
+      "appType": "notes",
+      "tags": [
+        "SQL"
+      ],
+      "summary": "A collection of database projects covering SQL queries, design and management.",
+      "description": "A collection of database projects demonstrating SQL queries, database design, and management systems, with practical implementations of database operations and data modelling.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/database-projects/cover",
+      "artwork": [
+        "/images/projects/database-projects/blueprint"
+      ]
+    },
+    {
+      "slug": "cpp-mini-project",
+      "repo": "cpp-mini-project",
+      "name": "cpp-mini-project",
+      "category": "dsa",
+      "appType": "other",
+      "tags": [
+        "C++"
+      ],
+      "summary": "A collection of C++ mini-projects covering OOP, STL and data structures.",
+      "description": "A collection of C++ programming mini-projects showcasing object-oriented concepts, STL usage, and modern C++ features, with practical implementations of data structures and algorithms.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/cpp-mini-project/cover",
+      "artwork": [
+        "/images/projects/cpp-mini-project/blueprint"
+      ]
+    },
+    {
+      "slug": "c-mini-project",
+      "repo": "c-mini-project",
+      "name": "c-mini-project",
+      "category": "dsa",
+      "appType": "other",
+      "tags": [
+        "C"
+      ],
+      "summary": "A collection of C mini-projects covering fundamentals and data structures.",
+      "description": "A collection of C programming mini-projects demonstrating fundamental concepts and practical implementations, including data structures, algorithms, and basic C programming.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [],
+      "snapshot": {
+        "stars": 3,
+        "forks": null
+      },
+      "cover": "/images/projects/c-mini-project/cover",
+      "artwork": [
+        "/images/projects/c-mini-project/blueprint"
+      ]
+    },
+    {
+      "slug": "mini-portfolio-generator-flask",
+      "repo": "mini-portfolio-generator-flask",
+      "name": "mini-portfolio-generator-flask",
+      "category": "web",
+      "appType": "web",
+      "tags": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "HTML"
+      ],
+      "summary": "A Flask web app that lets users create, preview and manage portfolio sites.",
+      "description": "A Flask-based web app that lets users create, preview, and manage their personal portfolio websites. Includes login/register, SQLite storage, and dynamic portfolio editing.",
+      "featured": false,
+      "visibility": "public",
+      "fork": false,
+      "liveDemo": "",
+      "links": [],
+      "screenshots": [],
+      "features": [
+        "Login and register",
+        "SQLite storage",
+        "Dynamic portfolio editing",
+        "Preview"
+      ],
+      "snapshot": {
+        "stars": 4,
+        "forks": null
+      },
+      "cover": "/images/projects/mini-portfolio-generator-flask/cover",
+      "artwork": [
+        "/images/projects/mini-portfolio-generator-flask/blueprint"
+      ]
+    }
+  ]
+}

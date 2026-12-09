@@ -1,0 +1,52 @@
+/* NEXORA design tokens — glossy black, wide white sans, red serif + red accent light */
+:root {
+  color-scheme: dark;
+
+  /* surfaces */
+  --bg: #0a0a0b;
+  --bg-raise: #0e0e10;
+  --surface: #131315;
+  --surface-2: #19191c;
+  --surface-3: #212125;
+
+  /* lines */
+  --line: rgba(236, 230, 220, 0.08);
+  --line-2: rgba(236, 230, 220, 0.15);
+
+  /* type */
+  --text: #f2eee7; /* warm white */
+  --text-2: #bab7b0; /* silver */
+  --text-3: #8a8780;
+  --text-4: #5f5d58;
+
+  /* accent: signal red "light" on glossy black — change these 5 values to retheme everything */
+  --accent: #e2453c;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(226, 69, 60, 0.13);
+  --accent-line: rgba(226, 69, 60, 0.5);
+  --accent-glow: rgba(226, 69, 60, 0.18);
+  --ring: rgba(236, 232, 226, 0.28);
+  --gloss: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0) 38%);
+
+  --ok: #8fb09c;
+  --warn: #d1a35b;
+  --bad: #c9776b;
+
+  --font-display: 'Archivo', 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* shape: restrained radii, hairline borders */
+  --r-1: 2px;
+  --r-2: 4px;
+  --r-3: 8px;
+
+  --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 12px 32px -18px rgba(0, 0, 0, 0.8);
+  --shadow-2: 0 30px 60px -30px rgba(0, 0, 0, 0.9), 0 0 0 1px var(--line);
+
+  --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
+  --nav-h: 64px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --max: 1320px;
+}
