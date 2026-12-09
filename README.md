@@ -1,14 +1,54 @@
-# NEXORA — *Ideas engineered into reality.*
+<div align="center">
+  <img src="./public/favicon.svg" width="72" height="72" alt="NEXORA logo">
+  <h1>NEXORA</h1>
+  <p><strong><em>Ideas engineered into reality.</em></strong></p>
+  <p>A project universe by <strong>Yogendra Bhange</strong> — 96 builds across AI, web, IoT, engineering, and more.</p>
+  <p>
+    <img src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" alt="React 19">
+    <img src="https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white" alt="TypeScript 5">
+    <img src="https://img.shields.io/badge/Vite-7-646cff?logo=vite&logoColor=white" alt="Vite 7">
+    <img src="https://img.shields.io/badge/Deploy-Netlify-00c7b7?logo=netlify&logoColor=white" alt="Deployed on Netlify">
+  </p>
+  <p>
+    <a href="#project-highlights">Explore the project</a> ·
+    <a href="#1-run-it-locally">Run it locally</a> ·
+    <a href="#7-deploy-to-netlify">Deploy to Netlify</a>
+  </p>
+</div>
 
-A personal project universe by **Yogendra Bhange** · React + TypeScript + Vite · deploys to Netlify as a static site.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./public/images/projects/civicpulse-ai/cover-960.webp" alt="Illustrative cover artwork for CivicPulse AI" width="100%">
+      <strong>CivicPulse AI</strong><br><sub>AI · civic technology</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./public/images/projects/mediqueue-sih1620-opd-management/cover-960.webp" alt="Illustrative cover artwork for MediQueue" width="100%">
+      <strong>MediQueue</strong><br><sub>Healthcare · full stack</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./public/images/projects/arduino-rover/cover-960.webp" alt="Illustrative cover artwork for Arduino Rover" width="100%">
+      <strong>Arduino Rover</strong><br><sub>Electronics · robotics</sub>
+    </td>
+  </tr>
+</table>
 
-- 96 repositories catalogued from your GitHub screenshots, in 9 categories
-- Search, category / technology / featured filters, 3 sort modes (state lives in the URL, so views are shareable)
-- Project pages: gallery + lightbox on the left, full write-up on the right
-- Live GitHub enrichment (stars, forks, language, updated date, default branch) with caching and graceful fallback
-- **Lucia**, the illustrated guide, with a 7-step guided tour
-- **YogiAI**, a local, rule-based, project-aware assistant (not a generative model)
-- No admin panel, no database, no auth, no paid API, no secrets
+<p align="center"><sub>Original, code-generated project artwork — illustrative, not product screenshots.</sub></p>
+
+## Project highlights
+
+| Discover | Explore | Get help |
+| --- | --- | --- |
+| Browse 96 projects across 9 categories, with searchable, shareable filters and sorting. | Open detailed project pages with galleries, lightboxes, features, and technology notes. | Meet **Lucia**, the guided tour, and **YogiAI**, a local project-aware assistant. |
+
+Live GitHub data enriches public projects with stars, forks, languages, and update dates. The site remains usable when the API is unavailable. No database, authentication, paid API, or secrets required.
+
+<div align="center">
+  <a href="#2-where-things-live">Architecture</a> ·
+  <a href="#3-adding-or-editing-a-project">Add a project</a> ·
+  <a href="#4-github-api-integration">GitHub integration</a> ·
+  <a href="#8-design-notes">Design notes</a>
+</div>
 
 ---
 
